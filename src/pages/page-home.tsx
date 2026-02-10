@@ -1,8 +1,15 @@
 import Container from "../components/container"
+import TaskSummary from "../core-components/tasks-summary"
+import TaskList from "../core-components/task-list"
 
 export default function PageHome(){
     
     return (
-        <Container>    <>Pagina Home!</> </Container>
+        <Container as="article" className="space-y-3"> 
+          <header className="flex items-center justify-between">
+            <TaskSummary/>
+          </header>
+          <TaskList/>
+        </Container>
            )
 }  
